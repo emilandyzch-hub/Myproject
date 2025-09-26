@@ -10,9 +10,9 @@
     <view style="font-size:32rpx;font-weight:600;margin-bottom:16rpx;">第{{currentIndex+1}}题</view>
     <view style="margin-bottom:16rpx;">{{currentQuestion.text}}</view>
     <radio-group bindchange="onChoose">
-      <label wx:for="{{currentQuestion.options}}" wx:key="op" style="display:block;margin:12rpx 0;">
+      <label wx:for="{{currentQuestion.options}}" wx:key="op" class="label-row">
         <radio value="{{index}}" checked="{{answers[currentIndex] == index}}"/>
-        <text style="margin-left:12rpx;">{{item}}</text>
+        <text>{{item}}</text>
       </label>
     </radio-group>
   </view>

@@ -2,18 +2,18 @@
   <view class="card" wx:if="{{result}}">
     <view style="display:flex;justify-content:space-between;align-items:center;">
       <view>
-        <view style="font-size:28rpx;color:#666;">寿命预测</view>
+        <view class="text-subtle">寿命预测</view>
         <view style="font-size:48rpx;font-weight:700;">{{result.predictedLifespan}} 岁</view>
       </view>
       <view>
-        <view style="font-size:28rpx;color:#666;">总体评分</view>
+        <view class="text-subtle" style="text-align:right;">总体评分</view>
         <view style="font-size:48rpx;font-weight:700;text-align:right;">{{result.totalScore}} 分</view>
       </view>
     </view>
   </view>
 
   <view class="card" wx:if="{{result}}" style="margin-top:24rpx;">
-    <view style="font-weight:600;margin-bottom:12rpx;">健康维度分析</view>
+    <view class="section-title" style="margin-bottom:12rpx;">健康维度分析</view>
     <block wx:for="{{result.dimensions}}" wx:key="tag">
       <view style="display:flex;align-items:center;justify-content:space-between;margin:10rpx 0;">
         <view style="width:180rpx;">{{item.tag}}</view>
@@ -30,7 +30,7 @@
   </view>
 
   <view class="card" wx:if="{{result && result.suggestions && result.suggestions.length}}" style="margin-top:24rpx;">
-    <view style="font-weight:600;margin-bottom:12rpx;">健康建议</view>
+    <view class="section-title" style="margin-bottom:12rpx;">健康建议</view>
     <block wx:for="{{result.suggestions}}" wx:key="idx">
       <view style="margin-bottom:12rpx;">• {{item}}</view>
     </block>

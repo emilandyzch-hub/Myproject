@@ -1,5 +1,5 @@
 .card{margin-bottom:24rpx;}
-radio{transform: scale(0.9);}
+radio{transform: scale(0.9);} 
 .assess-page{padding-bottom: 140rpx;}
 .footer-bar{
   position: fixed;
@@ -11,4 +11,6 @@ radio{transform: scale(0.9);}
 }
 .footer-bar .btn-secondary{flex:1;}
 .footer-bar .btn-primary{flex:1;}
-progress{margin-top: 12rpx;} 
+progress{margin-top: 12rpx;}
+.label-row{display:flex;align-items:center;padding: 16rpx 12rpx;border-radius: 12rpx;background:#f8faf9;margin: 8rpx 0;}
+.label-row text{margin-left:12rpx;} 
