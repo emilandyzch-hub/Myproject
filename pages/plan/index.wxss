@@ -1,0 +1,2 @@
+.card{margin-bottom:24rpx;}
+button[size="mini"]{line-height: 56rpx;} 

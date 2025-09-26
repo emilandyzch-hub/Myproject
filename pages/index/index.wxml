@@ -1,0 +1,7 @@
+<view class="container">
+  <view class="card">
+    <view style="font-size:36rpx;font-weight:600;margin-bottom:16rpx;">健康评估小程序</view>
+    <view style="color:#666;margin-bottom:24rpx;">通过30道题评估健康习惯，预测寿命，并提供个性化建议与长寿计划。</view>
+    <button class="btn-primary" bindtap="goStart">开始评估</button>
+  </view>
+</view> 

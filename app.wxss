@@ -1,0 +1,26 @@
+page {
+  background-color: #f7f8fa;
+  color: #111;
+}
+
+.container {
+  padding: 24rpx;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0,0,0,0.04);
+}
+
+.btn-primary {
+  background: #07c160;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #07c160;
+  border: 2rpx solid #07c160;
+} 

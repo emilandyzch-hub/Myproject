@@ -1,0 +1,25 @@
+<view class="container">
+  <view class="card">
+    <view style="font-size:32rpx;font-weight:600;margin-bottom:12rpx;">长寿指南</view>
+    <view style="color:#666;">基于健康证据整理的通用长寿建议，供日常实践参考。</view>
+  </view>
+  <view class="card" style="margin-top:24rpx;">
+    <view style="font-weight:600;margin-bottom:8rpx;">日常清单</view>
+    <view>- 蔬果≥5份、全谷、优质蛋白</view>
+    <view>- 每日步数≥8000</view>
+    <view>- 规律作息，睡7-9小时</view>
+    <view>- 少糖少盐，限制加工食品</view>
+  </view>
+  <view class="card" style="margin-top:24rpx;">
+    <view style="font-weight:600;margin-bottom:8rpx;">每周计划</view>
+    <view>- 中等强度有氧≥150分钟</view>
+    <view>- 力量训练≥2次，覆盖大肌群</view>
+    <view>- 1-2次高强度间歇（量力而行）</view>
+  </view>
+  <view class="card" style="margin-top:24rpx;">
+    <view style="font-weight:600;margin-bottom:8rpx;">健康管理</view>
+    <view>- 每年体检，管理血压血脂血糖</view>
+    <view>- 口腔护理与疫苗接种</view>
+    <view>- 心理健康与压力管理</view>
+  </view>
+</view> 

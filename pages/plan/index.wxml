@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="card">
+    <view style="font-size:32rpx;font-weight:600;margin-bottom:12rpx;">我的健康长寿计划</view>
+    <block wx:if="{{plan && plan.length}}">
+      <block wx:for="{{plan}}" wx:key="idx">
+        <view style="display:flex;align-items:center;justify-content:space-between;margin:12rpx 0;">
+          <text>- {{item}}</text>
+          <button size="mini" class="btn-secondary" data-index="{{index}}" bindtap="markDone">完成</button>
+        </view>
+      </block>
+    </block>
+    <block wx:else>
+      <view style="color:#666;">暂无计划，请先完成评估获得建议。</view>
+    </block>
+  </view>
+</view> 

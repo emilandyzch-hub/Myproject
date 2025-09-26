@@ -1,0 +1,14 @@
+.card{margin-bottom:24rpx;}
+radio{transform: scale(0.9);}
+.assess-page{padding-bottom: 140rpx;}
+.footer-bar{
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  background: #fff;
+  padding: 16rpx 24rpx calc(16rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -8rpx 24rpx rgba(0,0,0,0.06);
+  display:flex;gap:16rpx;justify-content:space-between;
+}
+.footer-bar .btn-secondary{flex:1;}
+.footer-bar .btn-primary{flex:1;}
+progress{margin-top: 12rpx;} 

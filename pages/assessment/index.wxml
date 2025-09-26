@@ -1,0 +1,25 @@
+<view class="container assess-page">
+  <view class="card">
+    <view style="display:flex;align-items:center;gap:16rpx;">
+      <view style="font-weight:600;">进度：{{currentIndex+1}} / {{questions.length}}</view>
+    </view>
+    <progress percent="{{progressPercent}}" active stroke-width="6" show-info="false"/>    
+  </view>
+
+  <view class="card" wx:if="{{currentQuestion}}">
+    <view style="font-size:32rpx;font-weight:600;margin-bottom:16rpx;">第{{currentIndex+1}}题</view>
+    <view style="margin-bottom:16rpx;">{{currentQuestion.text}}</view>
+    <radio-group bindchange="onChoose">
+      <label wx:for="{{currentQuestion.options}}" wx:key="op" style="display:block;margin:12rpx 0;">
+        <radio value="{{index}}" checked="{{answers[currentIndex] == index}}"/>
+        <text style="margin-left:12rpx;">{{item}}</text>
+      </label>
+    </radio-group>
+  </view>
+
+  <view class="footer-bar">
+    <button class="btn-secondary" bindtap="prev" wx:if="{{currentIndex>0}}">上一题</button>
+    <button class="btn-primary" bindtap="next" wx:if="{{currentIndex < questions.length-1}}" disabled="{{answers[currentIndex]===null}}">下一题</button>
+    <button class="btn-primary" bindtap="submit" wx:if="{{currentIndex == questions.length-1}}" disabled="{{answers[currentIndex]===null}}">提交评估</button>
+  </view>
+</view> 
